@@ -11,7 +11,6 @@ DROP TABLE IF EXISTS Participants;
 DROP TABLE IF EXISTS Production;
 PRAGMA foreign_keys = 1 ;
 
-P
 
 CREATE TABLE Anime
 (
